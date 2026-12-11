@@ -1,0 +1,254 @@
+{
+  "seed": 42,
+  "scenario": {
+    "annual_km": 80000.0,
+    "holding_years": 7,
+    "discount_rate": 0.05,
+    "fleet_size": 5
+  },
+  "energy_prices_gbp": {
+    "diesel_per_litre": 1.25,
+    "electricity_per_kwh": 0.25,
+    "hydrogen_per_kg": 9.0
+  },
+  "results": [
+    {
+      "powertrain": "Diesel",
+      "purchase_price_gbp": 120000.0,
+      "infrastructure_share_gbp": 0.0,
+      "energy_npv_gbp": 185163.94871672217,
+      "maintenance_npv_gbp": 83323.77692252496,
+      "fixed_npv_gbp": 34718.240384385404,
+      "residual_npv_gbp": 21320.43990390364,
+      "npv_gbp": 401885.52611972886,
+      "annualised_cost_gbp": 69453.7836601553,
+      "cost_per_km_gbp": 0.7176527252138015,
+      "lifetime_km": 560000.0,
+      "co2e_g_per_km": 803.1999999999999,
+      "lifetime_co2e_tonnes": 449.7919999999999
+    },
+    {
+      "powertrain": "Battery-electric",
+      "purchase_price_gbp": 300000.0,
+      "infrastructure_share_gbp": 20000.0,
+      "energy_npv_gbp": 133086.58814014404,
+      "maintenance_npv_gbp": 55549.184615016646,
+      "fixed_npv_gbp": 28931.866986987836,
+      "residual_npv_gbp": 42640.87980780728,
+      "npv_gbp": 494926.7599343413,
+      "annualised_cost_gbp": 85533.15279600433,
+      "cost_per_km_gbp": 0.883797785597038,
+      "lifetime_km": 560000.0,
+      "co2e_g_per_km": 238.04999999999995,
+      "lifetime_co2e_tonnes": 133.30799999999996
+    },
+    {
+      "powertrain": "Hydrogen fuel-cell",
+      "purchase_price_gbp": 400000.0,
+      "infrastructure_share_gbp": 0.0,
+      "energy_npv_gbp": 333295.10769009986,
+      "maintenance_npv_gbp": 74065.57948668886,
+      "fixed_npv_gbp": 31825.05368568662,
+      "residual_npv_gbp": 42640.87980780728,
+      "npv_gbp": 796544.861054668,
+      "annualised_cost_gbp": 137658.73827169792,
+      "cost_per_km_gbp": 1.4224015375976213,
+      "lifetime_km": 560000.0,
+      "co2e_g_per_km": 160.0,
+      "lifetime_co2e_tonnes": 89.6
+    }
+  ],
+  "sensitivity_fcev_minus_diesel": [
+    {
+      "parameter": "Discount rate",
+      "low_value": 0.02,
+      "high_value": 0.09,
+      "gap_at_low_gbp_per_km": 0.7249553299468464,
+      "gap_at_high_gbp_per_km": 0.6818988647838309,
+      "base_gap_gbp_per_km": 0.7047488123838198,
+      "swing_gbp_per_km": 0.043056465163015534
+    },
+    {
+      "parameter": "FCEV maintenance (\u00a3/km)",
+      "low_value": 0.1,
+      "high_value": 0.22,
+      "gap_at_low_gbp_per_km": 0.6551513261204124,
+      "gap_at_high_gbp_per_km": 0.7543462986472279,
+      "base_gap_gbp_per_km": 0.7047488123838198,
+      "swing_gbp_per_km": 0.09919497252681553
+    },
+    {
+      "parameter": "FCEV residual value (share)",
+      "low_value": 0.05,
+      "high_value": 0.3,
+      "gap_at_low_gbp_per_km": 0.7555117645359714,
+      "gap_at_high_gbp_per_km": 0.6286043841555925,
+      "base_gap_gbp_per_km": 0.7047488123838198,
+      "swing_gbp_per_km": 0.12690738038037885
+    },
+    {
+      "parameter": "Diesel price (\u00a3/litre)",
+      "low_value": 1.0,
+      "high_value": 1.6,
+      "gap_at_low_gbp_per_km": 0.7708787940683633,
+      "gap_at_high_gbp_per_km": 0.6121668380254587,
+      "base_gap_gbp_per_km": 0.7047488123838198,
+      "swing_gbp_per_km": 0.15871195604290467
+    },
+    {
+      "parameter": "FCEV hydrogen use (kg/km)",
+      "low_value": 0.065,
+      "high_value": 0.095,
+      "gap_at_low_gbp_per_km": 0.5931544682911526,
+      "gap_at_high_gbp_per_km": 0.8163431564764875,
+      "base_gap_gbp_per_km": 0.7047488123838198,
+      "swing_gbp_per_km": 0.22318868818533488
+    },
+    {
+      "parameter": "FCEV purchase price (\u00a3)",
+      "low_value": 300000.0,
+      "high_value": 500000.0,
+      "gap_at_low_gbp_per_km": 0.545213490869448,
+      "gap_at_high_gbp_per_km": 0.8642841338981916,
+      "base_gap_gbp_per_km": 0.7047488123838198,
+      "swing_gbp_per_km": 0.31907064302874355
+    },
+    {
+      "parameter": "Annual distance (km)",
+      "low_value": 50000.0,
+      "high_value": 120000.0,
+      "gap_at_low_gbp_per_km": 0.978805641023889,
+      "gap_at_high_gbp_per_km": 0.552495018694893,
+      "base_gap_gbp_per_km": 0.7047488123838198,
+      "swing_gbp_per_km": 0.42631062232899597
+    },
+    {
+      "parameter": "Hydrogen price (\u00a3/kg)",
+      "low_value": 6.0,
+      "high_value": 14.0,
+      "gap_at_low_gbp_per_km": 0.5063588673301892,
+      "gap_at_high_gbp_per_km": 1.0353987208065383,
+      "base_gap_gbp_per_km": 0.7047488123838198,
+      "swing_gbp_per_km": 0.5290398534763491
+    }
+  ],
+  "fleet_size_table": [
+    {
+      "fleet_size": 1,
+      "powertrain": "Diesel",
+      "cost_per_km_gbp": 0.7176527252138015
+    },
+    {
+      "fleet_size": 1,
+      "powertrain": "Battery-electric",
+      "cost_per_km_gbp": 0.9695120713113238
+    },
+    {
+      "fleet_size": 1,
+      "powertrain": "Hydrogen fuel-cell",
+      "cost_per_km_gbp": 1.4224015375976213
+    },
+    {
+      "fleet_size": 2,
+      "powertrain": "Diesel",
+      "cost_per_km_gbp": 0.7176527252138015
+    },
+    {
+      "fleet_size": 2,
+      "powertrain": "Battery-electric",
+      "cost_per_km_gbp": 0.9159406427398952
+    },
+    {
+      "fleet_size": 2,
+      "powertrain": "Hydrogen fuel-cell",
+      "cost_per_km_gbp": 1.4224015375976213
+    },
+    {
+      "fleet_size": 5,
+      "powertrain": "Diesel",
+      "cost_per_km_gbp": 0.7176527252138015
+    },
+    {
+      "fleet_size": 5,
+      "powertrain": "Battery-electric",
+      "cost_per_km_gbp": 0.883797785597038
+    },
+    {
+      "fleet_size": 5,
+      "powertrain": "Hydrogen fuel-cell",
+      "cost_per_km_gbp": 1.4224015375976213
+    },
+    {
+      "fleet_size": 10,
+      "powertrain": "Diesel",
+      "cost_per_km_gbp": 0.7176527252138015
+    },
+    {
+      "fleet_size": 10,
+      "powertrain": "Battery-electric",
+      "cost_per_km_gbp": 0.8730834998827524
+    },
+    {
+      "fleet_size": 10,
+      "powertrain": "Hydrogen fuel-cell",
+      "cost_per_km_gbp": 1.4224015375976213
+    },
+    {
+      "fleet_size": 25,
+      "powertrain": "Diesel",
+      "cost_per_km_gbp": 0.7176527252138015
+    },
+    {
+      "fleet_size": 25,
+      "powertrain": "Battery-electric",
+      "cost_per_km_gbp": 0.8666549284541809
+    },
+    {
+      "fleet_size": 25,
+      "powertrain": "Hydrogen fuel-cell",
+      "cost_per_km_gbp": 1.4224015375976213
+    },
+    {
+      "fleet_size": 50,
+      "powertrain": "Diesel",
+      "cost_per_km_gbp": 0.7176527252138015
+    },
+    {
+      "fleet_size": 50,
+      "powertrain": "Battery-electric",
+      "cost_per_km_gbp": 0.8645120713113238
+    },
+    {
+      "fleet_size": 50,
+      "powertrain": "Hydrogen fuel-cell",
+      "cost_per_km_gbp": 1.4224015375976213
+    }
+  ],
+  "annual_km_break_even": null,
+  "hydrogen_price_break_even_vs_diesel": null,
+  "hydrogen_price_break_even_vs_bev": null,
+  "findings": [
+    "Cheapest option in this run: Diesel at \u00a30.72 per km.",
+    "Diesel \u00a30.72/km, battery-electric \u00a30.88/km, hydrogen fuel-cell \u00a31.42/km.",
+    "Hydrogen costs \u00a30.70/km more than diesel and \u00a30.54/km more than battery-electric in this run.",
+    "No break-even for hydrogen price against diesel inside the range tested.",
+    "No break-even for hydrogen price against battery-electric inside the range tested.",
+    "No break-even for annual distance, hydrogen against diesel inside the range tested.",
+    "Even with hydrogen at \u00a30/kg, the fuel-cell truck costs \u00a30.83/km in this run, so the purchase price alone keeps it above diesel.",
+    "At \u00a36/kg hydrogen, the fuel-cell truck would need a purchase price near \u00a382,604 to match diesel.",
+    "At \u00a39/kg hydrogen, even a free fuel-cell truck would not match diesel in this run."
+  ],
+  "required_fcev_purchase_price_vs_diesel": {
+    "6.0": 82603.91333804172,
+    "9.0": null
+  },
+  "fcev_cost_per_km_at_zero_hydrogen_price": 0.8272317024367289,
+  "charts": [
+    "cost_per_km_by_powertrain.png",
+    "cumulative_cost.png",
+    "tornado_sensitivity.png",
+    "breakeven_annual_km.png",
+    "breakeven_hydrogen_price.png",
+    "fleet_size_scenarios.png"
+  ]
+}

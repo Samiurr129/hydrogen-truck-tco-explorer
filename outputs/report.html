@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head><meta charset="utf-8">
+<title>Hydrogen Truck TCO Explorer: report</title>
+<style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;
+padding:0 1rem;line-height:1.5}table{border-collapse:collapse;font-size:.85rem}
+td,th{border:1px solid #ccc;padding:.3rem .5rem;text-align:right}
+td:first-child,th:first-child{text-align:left}</style></head>
+<body>
+<h1>Hydrogen Truck TCO Explorer</h1>
+<p>Diesel against battery-electric against hydrogen fuel-cell trucks for a
+small UK fleet. All inputs are stated assumptions, not measured fleet data.
+Costs exclude VAT.</p>
+<h2>Key findings from this run</h2>
+<ul><li>Cheapest option in this run: Diesel at £0.72 per km.</li>
+<li>Diesel £0.72/km, battery-electric £0.88/km, hydrogen fuel-cell £1.42/km.</li>
+<li>Hydrogen costs £0.70/km more than diesel and £0.54/km more than battery-electric in this run.</li>
+<li>No break-even for hydrogen price against diesel inside the range tested.</li>
+<li>No break-even for hydrogen price against battery-electric inside the range tested.</li>
+<li>No break-even for annual distance, hydrogen against diesel inside the range tested.</li>
+<li>Even with hydrogen at £0/kg, the fuel-cell truck costs £0.83/km in this run, so the purchase price alone keeps it above diesel.</li>
+<li>At £6/kg hydrogen, the fuel-cell truck would need a purchase price near £82,604 to match diesel.</li>
+<li>At £9/kg hydrogen, even a free fuel-cell truck would not match diesel in this run.</li></ul>
+<h2>Results table</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>powertrain</th>
+      <th>purchase_price_gbp</th>
+      <th>infrastructure_share_gbp</th>
+      <th>energy_npv_gbp</th>
+      <th>maintenance_npv_gbp</th>
+      <th>fixed_npv_gbp</th>
+      <th>residual_npv_gbp</th>
+      <th>npv_gbp</th>
+      <th>annualised_cost_gbp</th>
+      <th>cost_per_km_gbp</th>
+      <th>lifetime_km</th>
+      <th>co2e_g_per_km</th>
+      <th>lifetime_co2e_tonnes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Diesel</td>
+      <td>120,000.00</td>
+      <td>0.00</td>
+      <td>185,163.95</td>
+      <td>83,323.78</td>
+      <td>34,718.24</td>
+      <td>21,320.44</td>
+      <td>401,885.53</td>
+      <td>69,453.78</td>
+      <td>0.72</td>
+      <td>560,000.00</td>
+      <td>803.20</td>
+      <td>449.79</td>
+    </tr>
+    <tr>
+      <td>Battery-electric</td>
+      <td>300,000.00</td>
+      <td>20,000.00</td>
+      <td>133,086.59</td>
+      <td>55,549.18</td>
+      <td>28,931.87</td>
+      <td>42,640.88</td>
+      <td>494,926.76</td>
+      <td>85,533.15</td>
+      <td>0.88</td>
+      <td>560,000.00</td>
+      <td>238.05</td>
+      <td>133.31</td>
+    </tr>
+    <tr>
+      <td>Hydrogen fuel-cell</td>
+      <td>400,000.00</td>
+      <td>0.00</td>
+      <td>333,295.11</td>
+      <td>74,065.58</td>
+      <td>31,825.05</td>
+      <td>42,640.88</td>
+      <td>796,544.86</td>
+      <td>137,658.74</td>
+      <td>1.42</td>
+      <td>560,000.00</td>
+      <td>160.00</td>
+      <td>89.60</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Charts</h2>
+<figure><img src="charts/cost_per_km_by_powertrain.png" alt="cost_per_km_by_powertrain.png" style="max-width:100%"></figure>
+<figure><img src="charts/cumulative_cost.png" alt="cumulative_cost.png" style="max-width:100%"></figure>
+<figure><img src="charts/tornado_sensitivity.png" alt="tornado_sensitivity.png" style="max-width:100%"></figure>
+<figure><img src="charts/breakeven_annual_km.png" alt="breakeven_annual_km.png" style="max-width:100%"></figure>
+<figure><img src="charts/breakeven_hydrogen_price.png" alt="breakeven_hydrogen_price.png" style="max-width:100%"></figure>
+<figure><img src="charts/fleet_size_scenarios.png" alt="fleet_size_scenarios.png" style="max-width:100%"></figure>
+<p>See README.md for assumptions, sources and limitations.</p>
+</body></html>
